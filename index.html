@@ -1,18 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hridoy - Store Professional</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hridoy | Store Professional</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI',Arial,sans-serif; background:#f1f5f9; color:#1e293b; line-height:1.6; }
+  header { background:linear-gradient(135deg,#0f2a5c,#0d9488); color:#fff; text-align:center; padding:60px 20px 80px; }
+  .avatar { width:110px; height:110px; margin:0 auto 15px; border-radius:50%; background:#fff; color:#0f2a5c; font-size:48px; font-weight:bold; line-height:110px; }
+  header h1 { font-size:38px; }
+  main { max-width:800px; margin:-40px auto 30px; padding:0 15px; }
+  .card { background:#fff; border-radius:14px; padding:25px; margin-bottom:20px; box-shadow:0 8px 24px rgba(0,0,0,.08); transition:transform .25s; }
+  .card:hover { transform:translateY(-5px); }
+  h2 { color:#0f2a5c; border-left:5px solid #0d9488; padding-left:10px; margin-bottom:15px; }
+  .skills { display:flex; flex-wrap:wrap; gap:10px; }
+  .skills span { background:#ccfbf1; color:#115e59; padding:8px 16px; border-radius:30px; font-weight:600; }
+  footer { text-align:center; padding:20px; color:#64748b; }
+</style>
 </head>
-<body style="font-family:Arial; max-width:600px; margin:30px auto; padding:0 15px">
+<body>
+<header>
+  <div class="avatar">H</div>
   <h1>Hridoy</h1>
-  <p>Store professional, sweater and garments manufacturing.</p>
-  <h2>Skills</h2>
-  <ul>
-    <li>General and spare parts store</li>
-    <li>FIFO / LIFO</li>
-    <li>Factory audits</li>
-  </ul>
+  <p>Store Professional | Sweater &amp; Garments Manufacturing</p>
+</header>
+<main>
+  <section class="card">
+    <h2>About Me</h2>
+    <p>Store professional with about 4 years of experience in general store and spare parts management.</p>
+  </section>
+  <section class="card">
+    <h2>Experience</h2>
+    <p><b>Senior Store Officer</b></p>
+    <p><b>Store Officer</b></p>
+  </section>
+  <section class="card">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>General Store</span>
+      <span>Spare Parts Store</span>
+      <span>FIFO / LIFO</span>
+      <span>Factory Audits</span>
+    </div>
+  </section>
+</main>
+<footer>&copy; 2027 Hridoy</footer>
 </body>
 </html>
